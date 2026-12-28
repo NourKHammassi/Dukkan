@@ -483,3 +483,35 @@ $RECYCLE.BIN/
 
 src/Dukkan.API/appsettings.json
 src/Dukkan.Infrastructure/Persistence/DesignTimeDbContextFactory.cs
+# === .NET secrets — NEVER commit ===
+**/appsettings.json
+**/appsettings.Development.json
+**/appsettings.*.json
+!**/appsettings.example.json
+ 
+# === .NET build artifacts ===
+bin/
+obj/
+publish/
+out/
+ 
+# === Node / React (client) ===
+client/node_modules/
+client/dist/
+client/.env
+client/.env.local
+client/.env.production
+ 
+# === Docker ===
+docker-compose.override.yml
+ 
+# === IDE ===
+.vs/
+.vscode/
+*.user
+*.suo
+*.swp
+ 
+# === OS ===
+.DS_Store
+Thumbs.db
