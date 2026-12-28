@@ -35,7 +35,7 @@ export default function CartPage() {
 
         {/* ITEMS */}
         <div style={{ borderRight: '1px solid var(--border)' }}>
-          {items.map((item, i) => (
+          {items.map((item) => (
             <div
               key={item.product.id}
               style={{ display: 'flex', gap: 0, borderBottom: '1px solid var(--border)', padding: '32px 40px', alignItems: 'flex-start' }}
