@@ -105,6 +105,13 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+// Auto-apply EF migrations on startup (Railway deploy)
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<DukkanDbContext>();
+    db.Database.Migrate();
+}
+
 // Global exception handler — FIRST in pipeline
 app.UseMiddleware<ExceptionHandlerMiddleware>();
 
